@@ -1,0 +1,38 @@
+## `pyproject.toml`
+
+```toml
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qkd-sim"
+version = "0.1.0"
+description = "Simulations of QKD protocols (BB84, B92, E91, SARG04) with channel loss, noise, and PNS attacks."
+readme = "README.md"
+authors = [
+    {name = "Nikita Ostrowski"},
+]
+license = {text = "MIT"}
+requires-python = ">=3.7"
+dependencies = [
+    "numpy"
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.urls]
+Homepage = "https://github.com/throughTheGalaxy/qkd-sim"
+Repository = "https://github.com/throughTheGalaxy/qkd-sim.git"
+
+[tool.setuptools.packages]
+find = {}
